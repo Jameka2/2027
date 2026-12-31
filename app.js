@@ -8,7 +8,7 @@
   const preview = params.get('preview') === '1' && !isReload;
   const demo = params.get('demo') === '1' || (params.get('preview') === '1' && isReload);
   // 12:00 AM January 1, 2027 in Cairo (UTC+2).
-  const TARGET = Date.UTC(2026, 11, 31, 22, 0, 0);
+  const TARGET = Date.UTC(2026, 11, 30, 22, 0, 0);
   let deadline = demo ? Date.now() + 5000 : TARGET;
   let clockReady = false;
   const lock = $('lock'), site = $('site'), fx = $('fx');
