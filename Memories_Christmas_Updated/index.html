@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#5a0f1f">
+<meta name="robots" content="noindex,nofollow">
+<title>A gift for Hajar 🎁</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A gift for you">
+<meta property="og:title" content="A gift for you 🎁">
+<meta property="og:description" content="Wrapped with love, just for you. Open it when you are ready.">
+<meta name="description" content="Wrapped with love, just for you. Open it when you are ready.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A gift for you 🎁">
+<meta name="twitter:description" content="Wrapped with love, just for you. Open it when you are ready.">
+<script>
+(function () {
+  // Any refresh of the gift or memories page restarts the whole journey.
+  const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  const reloaded = nav ? nav.type === 'reload' : !!(performance.navigation && performance.navigation.type === 1);
+  if (!reloaded) return;
+  const root = new URL('../index.html', location.href);
+  const params = new URLSearchParams(location.search);
+  if (params.get('mode') === 'demo') root.searchParams.set('demo', '1');
+  document.documentElement.style.visibility = 'hidden';
+  location.replace(root.href);
+})();
+</script>
+<style>body{background:#5a0f1f}</style>
+<link rel="stylesheet" href="./fonts.css?v=50">
+<link rel="stylesheet" href="./style.css?v=50">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<!-- 1. GATE -->
+<section id="gate" class="gate">
+  <p class="gate__label">A little gift for you, Hajar.</p>
+  <div class="gift" id="gift">
+    <span class="gift__glow" aria-hidden="true"></span>
+    <img class="gift__base" src="assets/gate-base.png" alt="" aria-hidden="true">
+    <img class="gift__lid" src="assets/gate-lid.png" alt="A cream gift box with green trees, snowflakes and a burgundy bow">
+    <span class="burst" id="burst" aria-hidden="true"></span>
+  </div>
+</section>
+
+<!-- SITE -->
+<main id="site" class="site" hidden>
+
+  <!-- 2. TREE -->
+  <section class="tree" aria-label="Memory tree">
+    <div class="tree__stage" id="treeStage">
+      <img class="tree__img" src="assets/tree.jpg" alt="Christmas tree">
+    </div>
+  </section>
+
+<!-- 3. HAPPY NEW YEAR CARD -->
+<section class="cardwrap">
+  <div class="card reveal" style="position:relative;">
+
+    <img class="card__bg" src="assets/card.jpg" alt="">
+
+    <div class="card__text" style="
+      position:absolute;
+      top:21%;
+      left:12%;
+      right:12%;
+      bottom:37%;
+      width:auto;
+      height:auto;
+      transform:none;
+      padding:0;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      text-align:center;
+      container-type:inline-size;
+    ">
+
+      <h2 class="card__title" style="
+        font-size:11cqw;
+        line-height:1.2;
+        margin:0 0 10px;
+      ">
+        Happy New Year
+      </h2>
+
+      <div class="personal-card" dir="rtl" style="
+        font-family:Tahoma, Arial, sans-serif;
+        font-size:5.8cqw;
+        line-height:1.5;
+        font-weight:600;
+        color:#542326;
+        margin:0;
+      ">
+
+        <p style="margin:0 0 7px;">
+          كل سنة وإنتِ طيبة يا هجورتي ❤️
+        </p>
+
+        <p style="margin:0 0 7px;">
+          تالت سنة لينا سوا، ويا رب كل السنين الجاية
+          وإحنا مع بعض.
+        </p>
+
+        <p style="margin:0 0 7px;">
+          يا رب 2027 تكون سنة حلوة زي قلبك،
+          وتكوني فيها أسعد وأنجح واحدة،
+          وتحققي كل اللي نفسك فيه.
+        </p>
+
+        <p style="margin:0 0 10px;">
+          كل سنة وضحكتك منورة الدنيا.
+        </p>
+
+        <p dir="ltr" style="
+          font-family:Georgia, serif;
+          font-size:4.8cqw;
+          font-weight:bold;
+          font-style:italic;
+          line-height:1.4;
+          margin:0 0 7px;
+        ">
+          Three years of friendship, and here's to a
+          lifetime of beautiful memories.
+        </p>
+
+        <p dir="ltr" style="
+          font-family:Georgia, serif;
+          font-size:5cqw;
+          font-weight:bold;
+          line-height:1.4;
+          margin:0;
+        ">
+          Happy New Year, My Best Friend ❤️
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- 4. SONG -->
+  <section class="song reveal">
+    <h3 class="song__title">
+      <button class="song__toggle" id="songToggle" type="button" aria-pressed="false" aria-label="Play our song">Play our song</button>
+    </h3>
+    <div class="vinyl" id="vinyl" role="button" tabindex="0" aria-pressed="false" aria-label="Play our song">
+      <div class="vinyl__spin" id="vinylSpin">
+        <img class="vinyl__disc" src="assets/disc.png" alt="A burgundy vinyl record">
+      </div>
+      <span class="vinyl__label" aria-hidden="true"><span class="vinyl__word">Christmas</span><i class="vinyl__play"></i></span>
+    </div>
+    <audio id="audio" src="assets/song.mp3" preload="auto" playsinline></audio>
+  </section>
+
+  <!-- 5. Videos from the supplied 2026 project, before the original memory frames. -->
+  <section class="video-memories reveal" aria-label="Video memories">
+    <h2>Our Beautiful Memories</h2>
+    <div class="memory-video">
+      <iframe
+        id="bgMusic"
+        src="https://tube.rvere.com/embed?v=HVgy8Ge0GJQ&amp;start=44&amp;autoplay=1&amp;enablejsapi=1"
+        title="أغنيتنا المفضلة"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="timeline">
+      <div class="memory-card">
+        <div class="memory-image1"><video controls playsinline preload="metadata" src="../2026-main/video4.mp4" aria-label="First memory video"></video></div>
+      </div>
+      <div class="memory-card">
+        <div class="memory-image1"><video controls playsinline preload="metadata" src="../2026-main/2.mp4" aria-label="Second memory video"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. MONTHS -->
+  <section class="months" id="months"></section>
+
+  <!-- 6. CLOSING -->
+  <section class="closing reveal">
+    <div class="closing__box">
+      <span class="closing__velvet" aria-hidden="true"></span>
+      <img class="closing__bow" src="assets/bow-real.png" alt="">
+      <p class="closing__text">Wishing you 365 days of happiness, success and peace, Hajar. Happy 2027!</p>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+  <figure class="frame frame--lb"><div class="frame__in"><img id="lbImg" alt=""></div></figure>
+  <p id="lbCap" class="lightbox__cap"></p>
+</div>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><filter id="velvetEdge" x="-8%" y="-12%" width="116%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.015 0.03" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<script src="./app.js?v=50"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New Year 2027 — For Hajar</title>
+<meta name="theme-color" content="#35040c">
+<meta name="description" content="A little something waiting for you.">
+<meta property="og:title" content="New Year 2027">
+<meta property="og:description" content="A little something waiting for you.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="greatvibes-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=50">
+<link rel="stylesheet" href="style.css?v=50">
+<script defer src="app.js?v=49"></script>
+</head>
+<body class="locked">
+<canvas id="snowfall" aria-hidden="true"></canvas>
+<section id="lock" class="lock" aria-label="New Year countdown">
+  <div class="lock-inner">
+    <div class="ornament" aria-hidden="true">✦</div>
+    <p class="lock-year">2027</p>
+    <p class="eyebrow">New Year</p>
+    <h1 class="script">Countdown</h1>
+    <div class="clock" id="clock" role="timer" aria-label="Time remaining until New Year">
+      <div class="unit"><b id="cd-d">--</b><span>Days</span></div>
+      <div class="unit"><b id="cd-h">--</b><span>Hours</span></div>
+      <div class="unit"><b id="cd-m">--</b><span>Minutes</span></div>
+      <div class="unit"><b id="cd-s">--</b><span>Seconds</span></div>
+    </div>
+    <p class="wait">Come back at midnight, December 31.</p>
+    <p class="timezone">Cairo time · January 1, 2027</p>
+  </div>
+</section>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="ny" aria-hidden="true"><span class="l1">Happy</span><span class="l2">New Year</span></div>
+<main id="site" hidden>
+  <section class="screen gate" id="gate">
+    <div class="ornament" aria-hidden="true">✦</div>
+    <h1 class="script section-title">For you</h1>
+    <button class="envwrap" id="envelope" type="button" aria-label="Open the envelope">
+      <img class="envelope-static" src="envelope.png" alt="A sealed red velvet envelope" width="877" height="625">
+    </button>
+    <button class="openword pill" id="envbtn" type="button">Open</button>
+  </section>
+</main>
+<noscript><p class="noscript">Please enable JavaScript to open your New Year gift.</p></noscript>
+</body>
+</html>
